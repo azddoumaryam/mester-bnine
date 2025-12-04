@@ -81,7 +81,7 @@ export default function Footer() {
               <li className="flex items-start space-x-2">
                 <MapPin className="w-4 h-4 text-gold mt-0.5 flex-shrink-0" />
                 <span className="text-gray-400 text-sm">
-                  123 Avenue Mohammed V<br />Casablanca, Maroc
+                Hay le mers, Av. Al Mourabitin<br />Dcheira El Jihadia , Maroc
                 </span>
               </li>
               <li className="flex items-center space-x-2">
@@ -90,7 +90,7 @@ export default function Footer() {
                   href="tel:+212600000000"
                   className="text-gray-400 hover:text-gold transition-colors text-sm"
                 >
-                  +212 600 000 000
+                  +212 665 638 487
                 </a>
               </li>
               <li className="flex items-center space-x-2">
